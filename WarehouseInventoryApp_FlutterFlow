@@ -1,0 +1,27 @@
+#  Warehouse Inventory System (FlutterFlow + Supabase)
+
+A multi-tenant warehouse management system created for a client on Upwork.  
+The system helps companies track items, categories, and storage locations with user roles and audit logging.
+
+
+###  Overview
+This project was developed using FlutterFlow and Supabase as the backend.  
+It includes multiple modules such as tenants, users, racks, bins, categories, items, and notifications.
+
+
+###  Features
+- Multi-tenant structure (separate data for each organization)  
+- Role-based access control (Admin, Manager, Staff)  
+- Inventory tracking with racks, bins, and item categories  
+- Notifications and audit logging  
+- Real-time database sync with Supabase  
+
+
+###  Technologies
+- FlutterFlow  
+- Supabase (PostgreSQL)  
+- Mermaid (for ER diagram documentation)  
+
+
+###  Purpose
+Developed as a freelance project to manage warehouse operations efficiently across multiple clients and users.
