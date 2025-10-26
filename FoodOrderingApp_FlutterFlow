@@ -1,1 +1,29 @@
+#  Food Ordering App (FlutterFlow + Firebase)
+
+A food ordering and calorie tracking mobile app built using FlutterFlow and Firebase.
+
+
+###  Overview
+This project was developed as part of a company technical assessment to demonstrate FlutterFlow and Firebase integration skills.  
+It allows users to calculate their daily calorie needs, browse food items, and place orders with a summary of total calories and price.
+
+
+###  Features
+- User input form (age, gender, height, weight) for calorie calculation  
+- Menu screen displaying food categories (Vegetables, Carbs, Meat)  
+- Real-time data fetching from Firebase Firestore  
+- Add to order / Remove from order functionality  
+- Live total calorie and price calculation  
+- Order summary screen with item details  
+
+
+### Technologies
+- FlutterFlow  
+- Firebase Firestore  
+- Firebase Authentication  
+- Custom Functions (for calorie calculations)
+
+
+###  Purpose
+A functional  app built to showcase real-world Firebase integration, state management, and clean UI in FlutterFlow.
 
