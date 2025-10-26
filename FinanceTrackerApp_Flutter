@@ -1,0 +1,21 @@
+#  Personal Finance Tracker (Flutter + Firebase)
+A personal project aimed at building a modern finance tracking app using Flutter and Firebase.
+###  Overview
+This app allows users to track expenses and income, visualize spending habits, and manage their finances.  
+It’s currently a work in progress, focused on Firebase integration and clean architecture in Flutter.
+
+###  Planned Features
+- Firebase Authentication (Login / Signup)  
+- Add, edit, and delete transactions  
+- View categorized spending and total balance  
+- Dashboard with summary charts  
+- Local caching
+
+###  Technologies
+- Flutter • Dart  
+- Firebase Authentication  
+- Cloud Firestore  
+- Provider (for state management)  
+
+###  Purpose
+Started as a learning project to strengthen Flutter + Firebase integration and demonstrate MVVM architecture principles.
